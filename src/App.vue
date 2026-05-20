@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
+import { defineAsyncComponent } from 'vue'
+
+const HelloWorld = defineAsyncComponent(() => import('./components/HelloWorld.vue'))
+const TheWelcome = defineAsyncComponent(() => import('./components/TheWelcome.vue'))
 </script>
 
 <template>
